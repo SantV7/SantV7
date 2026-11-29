@@ -1,8 +1,6 @@
-
 <!-- GitHub Profile README | SantV7 -->
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1020,100:312E81&height=165&section=header&text=VINÍCIUS%20SANTOS&fontSize=40&fontColor=FFFFFF&fontAlignY=40&desc=Junior%20Full%20Stack%20Developer%20%7C%20Software%20Engineer&descSize=18&descAlignY=68" alt="Vinícius Santos — Junior Full Stack Developer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1020,100:312E81&height=165&section=header&text=VIN%C3%8DCIUS%20SANTOS&fontSize=40&fontColor=FFFFFF&fontAlignY=40&desc=Full%20Stack%20Software%20Engineer&descSize=18&descAlignY=68" alt="Vinícius Santos — Full Stack Software Engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -11,126 +9,79 @@
   <a href="mailto:3izuna@gmail.com"><img src="https://img.shields.io/badge/EMAIL-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Open%20to%20work-Junior%20%26%20Internship-15803D?style=flat-square" alt="Open to junior and internship opportunities" />
-  <img src="https://img.shields.io/badge/Based%20in-Brasília%2C%20Brazil-334155?style=flat-square" alt="Based in Brasília, Brazil" />
-  <img src="https://img.shields.io/badge/Interested%20in-Remote%20roles-4338CA?style=flat-square" alt="Interested in remote roles" />
-</p>
+## About me
 
-## 👨‍💻 About me
+I'm a **Full Stack Software Engineer** based in Brasília, Brazil, with freelance experience building responsive web applications and secure REST APIs. I work primarily with **TypeScript, React, Node.js, PostgreSQL and Docker**, focusing on maintainability, performance, security and automated testing.
 
-I'm a **Full Stack Developer** with professional freelance experience building web applications and RESTful APIs. My main stack is **React, TypeScript, Node.js, Express, and PostgreSQL**.
+I'm pursuing a degree in Systems Analysis and Development at the Catholic University of Brasília (expected June 2028), and expanding my knowledge of Python, data engineering and AWS fundamentals.
 
-I enjoy building responsive interfaces, designing secure APIs, and improving software performance. I'm currently studying **Systems Analysis and Development at the Catholic University of Brasília (UCB)**, with expected graduation in **June 2028**.
+**Open to junior engineering and internship opportunities, international remote collaboration, and discussions about future sponsored relocation.**
 
-- 🔭 **Focus:** Full Stack development, API design, clean architecture and performance
-- ☁️ **Learning:** AWS cloud fundamentals and Python
-- 🌍 **Opportunities:** Remote junior and internship roles, including international teams hiring in Brazil
+## Engineering highlights
 
----
+| Outcome | Project |
+| --- | --- |
+| ~12 million records processed in 75.6 seconds | Spacecom technical assessment |
+| 58% reduction in application payload | Freelance e-commerce |
+| 40% reduction in average SQL query latency | Financial Reports API |
+| 81 passing Playwright end-to-end tests | KURIO technical assessment |
 
-## ⚡ Tech stack
+## Tech stack
 
 **Frontend**
 
-![Frontend skills](https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,sass&theme=dark)
+![Frontend](https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,sass&theme=dark)
 
 **Backend & databases**
 
-![Backend skills](https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,mongodb,mysql&theme=dark)
+![Backend](https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,mongodb,mysql&theme=dark)
 
-**Tools**
+**Engineering tools**
 
-![Development tools](https://skillicons.dev/icons?i=docker,git,github,postman,figma,vscode&theme=dark)
+![Tools](https://skillicons.dev/icons?i=docker,git,github,postman,figma,vscode&theme=dark)
 
-`REST APIs` · `JWT` · `RBAC` · `SQL` · `Clean Architecture` · `SOLID` · `Jest` · `Playwright`
+REST APIs · SQL · JWT · RBAC · Clean Architecture · SOLID · Jest · Playwright · CI/CD
 
----
+**Currently learning:** Python and AWS fundamentals.
 
-## 🚀 Featured projects
+## Selected engineering projects
 
-### 💳 Financial Reports API
+### Spacecom — Geospatial Encounter Detection
+*Technical assessment · Algorithms · Data processing*
 
-**Backend development · Security · Relational databases**
+- Built a Node.js 22 / TypeScript CLI to process approximately 12 million records in 75.6 seconds using streams and incremental processing.
+- Implemented 3D spatial indexing, Haversine distance calculations, event classification and deduplication.
+- Wrote 27 automated tests and validated two of seven JSON outputs against available official reference datasets.
 
-RESTful API with **9 endpoints**, JWT authentication, role-based access control (RBAC), PostgreSQL persistence with Prisma ORM, and a layered architecture.
+### KURIO — NFT Marketplace
+*Technical assessment · Frontend engineering · Quality*
 
-`Node.js` `Express` `TypeScript` `PostgreSQL` `Prisma` `Docker`
+- Built responsive catalogue, authentication, favourites, cart and checkout flows with React, TypeScript and TanStack Router/Query.
+- Simulated API responses and real-time events with MSW and a mock Socket.IO server.
+- Achieved 81 passing Playwright E2E tests and Lighthouse desktop scores of up to 99 in Performance and 100 in Accessibility, SEO and Best Practices.
 
----
+### Financial Reports API
+*Freelance · Backend engineering · Security*
 
-### 🛍️ NFT Marketplace
+- Built nine REST endpoints with Node.js, Express, TypeScript, PostgreSQL and Prisma.
+- Reduced average SQL query latency by 40% through indexing.
+- Implemented JWT, bcrypt, RBAC, validation and standardised error handling using Clean Architecture and SOLID.
 
-**Frontend development · API integration · Testing**
+### DocumentFlow — Document Management
+*Technical assessment · Full stack engineering*
 
-Responsive marketplace built around product browsing, authentication flows, cart and checkout interfaces, using modern React tooling.
+- Built document upload, download and comment workflows using React, TypeScript, Node.js, Express, Multer and PostgreSQL/Prisma.
+- Implemented validation and cascading deletion.
 
-`React` `TypeScript` `TanStack Query` `Tailwind CSS` `Playwright`
+### E-commerce Platform
+*Freelance · Frontend engineering · Performance*
 
----
+- Reduced application payload from 16.46 MB to 6.86 MB (58%) through asset optimisation, code splitting and minification.
+- Delivered responsive catalogue interfaces based on client requirements and Figma designs using React, TypeScript, Tailwind CSS and SCSS.
 
-### 📊 Financial Dashboard
-
-**Frontend development · Financial interfaces**
-
-Responsive dashboard for viewing financial information, statements, invoices, and related calculations.
-
-`React` `TypeScript` `CSS`
-
----
-
-### 🌦️ Currency & City Data
-
-**Frontend development · External APIs**
-
-Application integrating currency and weather information, including conversions and historical data.
-
-`React` `JavaScript` `REST APIs`
-
-<p align="center">
-  <a href="https://github.com/SantV7?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-202938?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" /></a>
-</p>
+[Explore all repositories](https://github.com/SantV7?tab=repositories) · [Visit my portfolio](https://sant-portfolio.vercel.app/)
 
 ---
 
-## 💼 Professional experience
-
-### Frontend Developer — Freelance E-commerce
-
-*January 2025*
-
-- Built responsive interfaces with **React, TypeScript, SCSS, and Tailwind CSS**.
-- Reduced application payload by **58%**, from **16.46 MB to 6.86 MB**, through asset and media optimization.
-- Contributed to API integration and improvements in mobile usability and performance.
-
-### Backend Developer — Financial Reports API
-
-*February 2026 · Freelance*
-
-- Developed **9 REST API endpoints** with Node.js, Express, and TypeScript.
-- Implemented **JWT authentication**, **RBAC**, and PostgreSQL persistence with Prisma ORM.
-- Applied **Clean Architecture**, **SOLID**, and Docker-based development workflows.
-
----
-
-## 📈 GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SantV7&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
----
-
-<p align="center">
-  <strong>Let's build something useful.</strong>
-</p>
-
-<p align="center">
-  Open to collaboration, junior positions, and software development internships.
-</p>
-
-<p align="center">
-  <a href="https://sant-portfolio.vercel.app/">Portfolio</a> ·
-  <a href="https://linkedin.com/in/viniciussant07">LinkedIn</a> ·
-  <a href="mailto:3izuna@gmail.com">Email</a>
-</p>
+<p align="center"><strong>Building reliable software, one measurable improvement at a time.</strong></p>
+<p align="center"><a href="https://linkedin.com/in/viniciussant07">LinkedIn</a> · <a href="mailto:3izuna@gmail.com">Email</a> · <a href="https://sant-portfolio.vercel.app/">Portfolio</a></p>
